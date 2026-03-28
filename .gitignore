@@ -1,0 +1,38 @@
+# Environment — never commit secrets
+.env
+.env.local
+
+# Python virtual environment (uv manages this)
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Data — logs and state contain sensitive trade info and PII
+data/logs/
+data/state.json
+
+# Keep these tracked (config, not secrets)
+!data/config_overrides.json
+!data/.gitkeep
+
+# NOTE: uv.lock is intentionally NOT ignored — commit it for reproducible installs
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
